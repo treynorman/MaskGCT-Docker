@@ -55,7 +55,7 @@ result = client.predict(
         target_text="Hey there, it's your computer, and I just wanted you to know you're great",
         target_len=-1,
         n_timesteps=100,
-        api_name="/predict"
+        api_name="/inference"
 )
 ```
 
