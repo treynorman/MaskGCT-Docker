@@ -37,7 +37,9 @@ docker run --runtime=nvidia --privileged --cap-add=ALL --name mask-gct -p 2121:2
 
 MaskGCT requires very short audio clips and performs best with clips in the 5 to 10 sec range. Longer clips often perform worse, surprisingly. For cloning, try to use voice samples with a diverse set of phonemes and voice intonation that matches your desired output. MaskGCT is not picky about background noise, stereo WAV files, or WAV file sample rates like similar models.
 
-If you do not have success with short voice clips, samples up to 30s long may get you better results. However, this is non-standard use and not recommended by the researchers. It's simply what I've found works as a last resort through experience.
+If you do not have success with short voice clips, samples up to 30s long may yield results. However, this is non-standard use and not recommended by the researchers. It's simply what I've found works as a last resort through experience.
+
+Timesteps below 95 are not recommended.
 
 **Ports for each service:**
 - 7860 - [MaskGCT Gradio App & API](https://github.com/open-mmlab/Amphion/blob/main/models/tts/maskgct/gradio_demo.py)
